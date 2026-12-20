@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+issueTrackerURL="https://github.com/Mrbysco/ThinIce/issues"
+license="MIT"
+
+[[mods]]
+modId="thinice"
+version="${file.jarVersion}"
+displayName="Thin Ice"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/thin-ice"
+authors="ShyNieke, Mrbysco"
+description='''
+Adds carpet variants of ice blocks that keep their slippery properties
+'''
+[[dependencies.thinice]]
+modId="minecraft"
+type="required"
+versionRange="[26.4,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.thinice]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.0-beta,)"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="thinice.mixins.json"

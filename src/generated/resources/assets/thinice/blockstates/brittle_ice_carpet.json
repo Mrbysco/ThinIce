@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "thinice:block/brittle_ice_carpet_0"
+    },
+    "age=1": {
+      "model": "thinice:block/brittle_ice_carpet_1"
+    },
+    "age=2": {
+      "model": "thinice:block/brittle_ice_carpet_2"
+    },
+    "age=3": {
+      "model": "thinice:block/brittle_ice_carpet_3"
+    }
+  }
+}

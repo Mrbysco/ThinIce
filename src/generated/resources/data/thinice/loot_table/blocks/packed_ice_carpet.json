@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_silk_touch",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thinice:packed_ice_carpet"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "thinice:blocks/packed_ice_carpet"
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.mrbysco.thinice.mixin",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "EntityMixin",
+    "IBlockStateExtensionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
