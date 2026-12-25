@@ -1,1 +1,1 @@
-* Initial build
+* Add Snow Litter block which can be obtained by transforming a snow layer using a shovel
