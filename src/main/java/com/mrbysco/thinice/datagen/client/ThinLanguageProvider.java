@@ -17,5 +17,6 @@ public class ThinLanguageProvider extends LanguageProvider {
 		this.addBlock(ThinRegistry.PACKED_ICE_CARPET, "Packed Ice Carpet");
 		this.addBlock(ThinRegistry.BLUE_ICE_CARPET, "Blue Ice Carpet");
 		this.addBlock(ThinRegistry.BRITTLE_ICE_CARPET, "Brittle Ice Carpet");
+		this.addBlock(ThinRegistry.SNOW_LITTER, "Snow Litter");
 	}
 }

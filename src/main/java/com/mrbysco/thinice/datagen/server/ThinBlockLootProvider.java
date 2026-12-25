@@ -19,6 +19,7 @@ public class ThinBlockLootProvider extends BlockLootSubProvider {
 		dropWhenSilkTouch(ThinRegistry.PACKED_ICE_CARPET.get());
 		dropWhenSilkTouch(ThinRegistry.BLUE_ICE_CARPET.get());
 		dropWhenSilkTouch(ThinRegistry.BRITTLE_ICE_CARPET.get());
+		add(ThinRegistry.SNOW_LITTER.get(), this.createSegmentedBlockDrops(ThinRegistry.SNOW_LITTER.get()));
 	}
 
 	@Override

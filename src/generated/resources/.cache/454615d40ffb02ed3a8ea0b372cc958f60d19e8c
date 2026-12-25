@@ -1,4 +1,4 @@
-// 26.4.1	2026-12-20T23:16:08.6791359	thinice-global/Registries for Reloadable (thinice[0]): [thinice]
+// 26.4.1	2026-12-25T03:14:27.7085642	thinice-global/Registries for Reloadable (thinice[0]): [thinice]
 26beb6dec01d70fe56bf12e40c2c41892d213bfa data/thinice/advancement/recipes/decorations/blue_ice_carpet.json
 3ea4e6335551496c06d9d7cd3388b96e931c2292 data/thinice/advancement/recipes/decorations/brittle_ice_carpet.json
 5ee60daa1352d0812ea8a8b77e47505e44249e88 data/thinice/advancement/recipes/decorations/ice_carpet.json
@@ -7,6 +7,7 @@ b7d0dae8f1292fb6db99c7d74e62aa062a26bf4a data/thinice/loot_table/blocks/blue_ice
 ce9ff106b5bac0a1433fd6fb342c9b3162f8e18b data/thinice/loot_table/blocks/brittle_ice_carpet.json
 c10245f7b8efaedd4eac465fce1553dbaa41e25a data/thinice/loot_table/blocks/ice_carpet.json
 8e6f4f5a469f23dbc26cb35443b7570ec7cc8553 data/thinice/loot_table/blocks/packed_ice_carpet.json
+7ed92337b8ee0446626073c64a37e28120971a37 data/thinice/loot_table/blocks/snow_litter.json
 089c9d6c42e712453972649707864f562eb654ed data/thinice/recipe/blue_ice_carpet.json
 e471a4fd364175869c4eb303768cd6e87a801ed7 data/thinice/recipe/brittle_ice_carpet.json
 f159ee90fca7c5937c9103a4ca83d8fbbade746d data/thinice/recipe/ice_carpet.json

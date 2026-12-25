@@ -4,12 +4,14 @@ import com.mrbysco.thinice.registry.ThinRegistry;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
+import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import net.minecraft.client.data.models.model.TextureMapping;
 import net.minecraft.client.data.models.model.TextureSlot;
+import net.minecraft.client.data.models.model.TexturedModel;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.Identifier;
@@ -28,6 +30,7 @@ public class ThinModelProvider extends ModelProvider {
 		createCarpet(blockModels, ThinRegistry.PACKED_ICE_CARPET.get(), Blocks.PACKED_ICE);
 		createCarpet(blockModels, ThinRegistry.BLUE_ICE_CARPET.get(), Blocks.BLUE_ICE);
 		createBrittleCarpet(blockModels, ThinRegistry.BRITTLE_ICE_CARPET.get());
+		createSnowLitter(blockModels, ThinRegistry.SNOW_LITTER.get());
 	}
 
 	private void createCarpet(BlockModelGenerators blockModels, Block block, Block originalBlock) {
@@ -63,6 +66,25 @@ public class ThinModelProvider extends ModelProvider {
 				);
 
 		blockModels.registerSimpleItemModel(block, ModelLocationUtils.getModelLocation(block, "_0"));
+	}
+
+	private void createSnowLitter(BlockModelGenerators blockModels, Block block) {
+		MultiVariant model1 = BlockModelGenerators.plainVariant(TexturedModel.LEAF_LITTER_1.create(block, blockModels.modelOutput));
+		MultiVariant model2 = BlockModelGenerators.plainVariant(TexturedModel.LEAF_LITTER_2.create(block, blockModels.modelOutput));
+		MultiVariant model3 = BlockModelGenerators.plainVariant(TexturedModel.LEAF_LITTER_3.create(block, blockModels.modelOutput));
+		MultiVariant model4 = BlockModelGenerators.plainVariant(TexturedModel.LEAF_LITTER_4.create(block, blockModels.modelOutput));
+		blockModels.registerSimpleFlatItemModel(block.asItem());
+		blockModels.createSegmentedBlock(
+				block,
+				model1,
+				BlockModelGenerators.LEAF_LITTER_MODEL_1_SEGMENT_CONDITION,
+				model2,
+				BlockModelGenerators.LEAF_LITTER_MODEL_2_SEGMENT_CONDITION,
+				model3,
+				BlockModelGenerators.LEAF_LITTER_MODEL_3_SEGMENT_CONDITION,
+				model4,
+				BlockModelGenerators.LEAF_LITTER_MODEL_4_SEGMENT_CONDITION
+		);
 	}
 
 	private TextureMapping brittleMapping(Material material) {

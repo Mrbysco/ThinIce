@@ -5,6 +5,7 @@ import com.mrbysco.thinice.block.BlueIceCarpetBlock;
 import com.mrbysco.thinice.block.BrittleIceCarpetBlock;
 import com.mrbysco.thinice.block.IceCarpetBlock;
 import com.mrbysco.thinice.block.SlipperyCarpetBlock;
+import com.mrbysco.thinice.block.SnowLitterBlock;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
@@ -12,6 +13,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -67,6 +69,18 @@ public class ThinRegistry {
 			.strength(0.1F)
 	);
 	public static final DeferredItem<BlockItem> BRITTLE_ICE_CARPET_ITEM = ITEMS.registerSimpleBlockItem(BRITTLE_ICE_CARPET);
+
+	public static final DeferredBlock<SnowLitterBlock> SNOW_LITTER = BLOCKS.registerBlock("snow_litter", SnowLitterBlock::new, properties -> properties
+			.mapColor(MapColor.SNOW)
+			.replaceable()
+			.noCollision()
+			.strength(0.1F)
+			.sound(BlockSoundSets.SNOW)
+			.isViewBlocking(Blocks.NEAR_PLANE_INTERSECTS_BOUNDS)
+			.pushReaction(PushReaction.POPPED)
+
+	);
+	public static final DeferredItem<BlockItem> SNOW_LITTER_ITEM = ITEMS.registerSimpleBlockItem(SNOW_LITTER);
 
 	public static final Supplier<CreativeModeTab> TAB = CREATIVE_MODE_TABS.register("tab", (properties) -> CreativeModeTab.builder()
 			.icon(() -> new ItemStack(ICE_CARPET.get()))
